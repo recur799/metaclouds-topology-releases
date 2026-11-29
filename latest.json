@@ -2,9 +2,14 @@
   "payload": {
     "schema": 1,
     "product": "metaclouds-topology-exporter",
-    "version": "1.1.9",
-    "notes": "1. 打开工具先显示本地数据，每个场所每天首次进入时提示更新；选择后才开始采集。\n2. 设备更新按所选设备及上下游范围读取，修复 NAC 设备误触发全网更新；完成后显示连接和配置的前后变化。\n3. 优化设备、VLAN 和接口搜索，保留关键词并支持再次展开候选；查询后显示相关上下游路径。\n4. 完善 ARP、MAC 与已知邻接的路径核对，保留学习接口和判断依据，区分推断与已确认直连。\n5. VLAN 助手增加互联接口追加 VLAN；DHCP 新建复用 VLAN、双核心网关准备流程，核对地址、网段和多活 MAC 冲突。\n6. 统一变更助手布局与按钮，增加分层大纲、设备管理入口和可复制的 OA 概述；修复命令复制，补齐 DHCP Word 与图片导出。\n7. 完善内置资料的页码、章节跳转、查找和缩放；右侧页面支持最大化与还原，保留阅读位置。\n8. 增加设备账号模板导入和诊断日志导出，按设备能力提供 SSH、控制器终端或 NAC 管理入口。\n9. Windows 与 macOS Intel、M 芯片版本同步更新；保留 Mac r3 的联网更新验签修复。采集与方案生成不自动下发配置。\n\nMac 双芯片版通过自动验收后发布；实机业务测试由维护者在上线后完成。\n",
+    "version": "1.2.0",
+    "notes": "Windows 1.2\n\n1. 改用 MetaClouds.exe 启动，正常使用不显示命令行窗口。旧桌面图标和 BAT 入口继续可用。\n2. 修复安装版的在线更新入口。此前收到 1.1.8 或 1.1.9 安装包的用户，请关闭工具后运行本版 Setup，沿用原目录覆盖升级一次，无需卸载；账号、场所、设置和缓存继续保留。此后可在工具内“更新并重启”。\n3. 安装目录增加 uninstall.exe，开始菜单增加卸载入口。卸载保留本机账号、设置、缓存和用户导出文件。\n\n本次仅更新 Windows。Mac Apple Silicon 保持 1.1.9，Intel Mac 保持 1.1.8 r3。\n",
     "history": [
+      {
+        "version": "1.2.0",
+        "date": "2026-11-29",
+        "notes": "1. Windows 改用 MetaClouds.exe 启动，正常使用不显示命令行窗口；旧桌面图标和 BAT 入口继续可用。\n2. 修复安装版的在线更新入口。1.1.8、1.1.9 安装版需先运行本版 Setup，沿用原目录覆盖升级一次，无需卸载；账号、场所、设置和缓存继续保留，之后可在工具内更新并重启。\n3. 安装目录增加 uninstall.exe，开始菜单增加卸载入口；卸载保留本机账号、设置、缓存和用户导出文件。\n4. 本次仅更新 Windows；Mac Apple Silicon 保持 1.1.9，Intel Mac 保持 1.1.8 r3。"
+      },
       {
         "version": "1.1.9",
         "date": "2026-11-28",
@@ -66,11 +71,11 @@
         "version": "1.0.0"
       }
     ],
-    "size": 44570323,
-    "sha256": "db92be02a6f9671f85fe541525bd47fc824b79d64285d31e38043744e5cbf931",
+    "size": 44574772,
+    "sha256": "4b419820f16c2fc29dc9e24098b7c534bf196816036d3db72d55bbc3dcfcf10a",
     "urls": [
-      "https://gitee.com/recur_799/metaclouds-topology-releases/releases/download/v1.1.9/topology-exporter-1.1.9.zip",
-      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.1.9/topology-exporter-1.1.9.zip"
+      "https://gitee.com/recur_799/metaclouds-topology-releases/releases/download/v1.2.0/topology-exporter-1.2.0.zip",
+      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.0/topology-exporter-1.2.0.zip"
     ],
     "minimum_python": [
       3,
@@ -102,6 +107,8 @@
       "程序文件/workbench/discovery.css",
       "程序文件/workbench/device-access.js",
       "程序文件/assets/pdfjs-resources.txt",
+      "程序文件/windows_launcher.py",
+      "程序文件/windows-launcher.json",
       "程序文件/platform_runtime.py",
       "程序文件/companion_terminal.py",
       "程序文件/assets/configuration-guide.pdf.txt",
@@ -207,5 +214,5 @@
       "程序文件/lld_export.py"
     ]
   },
-  "signature": "Wm5D6gM7lMuwbCvhsouTR7I7AJDuo524gLP3yAUWkKcZiOZwhi01FR2OMIBsrQa+sgQobH03Wvzo8Rg16OXXCA=="
+  "signature": "WOqwJfObZE0kN9+NZADqC54sE2p/VxTV3uocnHtKMr+xqutwhKiuacQYOvGyNcOEemqtT942vpAc7JICCx9MCA=="
 }
