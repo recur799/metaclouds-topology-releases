@@ -2,8 +2,8 @@
   "payload": {
     "schema": 2,
     "product": "metaclouds-topology-exporter",
-    "version": "1.2.1",
-    "notes": "元创云端运维巡检工具 1.2.1\n\n本次发布 Windows 与 Mac Apple Silicon；Intel Mac 保持现版。\n\n- 修正 NAC 合并中端口缺失、多端口对应不明的关系丢失问题，保留待确认连接及两端信息。\n- 重复更新不再累积同一告警，历史连接和离线设备保留原状态。\n- 分开判断拓扑读取失败与一般提示，保存失败时保留有效缓存并准确显示结果。\n- 诊断包补充本次候选、比较基线和各阶段结果，可离线回放保存校验；按原有规则脱敏。\n\n验证：Windows 安装版、便携版在线更新与回滚已通过；Apple Silicon 本机构建、启动、公开更新检查及原生自动验收已通过。\n原 Mac 现场的最终保存失败尚未复现，现场合并及实际界面更新验证仍待完成；本次不将其标记为已解决。\n",
+    "version": "1.2.2",
+    "notes": "元创云端运维巡检工具 1.2.2\n\n- 修复 Mac 内置 NAC 页面的浏览器识别、登录按钮兼容及登录后状态更新，减少同次运行反复请求钥匙串授权。\n- 统一浏览器工具栏和标签按钮的高度、图标与文字对齐。\n- 补充华为、锐捷、华三基础厂商、型号及版本识别；保留识别来源，信息不足或冲突时明确显示。\n- 改进采集失败阶段提示和有效缓存保留。\n\nWindows x64 已通过现场 NAC 自动登录、多设备标签切换、明暗主题、窄窗口与最大化还原验证。macOS ARM64 的同源 test.4 已通过用户现场验证。\nWindows 包沿用按环境准备 x64/ARM64 组件的通用入口；本次没有 Windows ARM64 真机验证。厂商识别通过构造数据验证，真实设备兼容范围继续补充。\n",
     "history": [
       {
         "version": "1.2.1",
@@ -76,11 +76,11 @@
         "version": "1.0.0"
       }
     ],
-    "size": 92887745,
-    "sha256": "264cd29b26ffb2169f02bf5cab3c2196798f28f3cf03d283763cbc4ea1e90e97",
+    "size": 92907571,
+    "sha256": "c12f2dd87c4d3713f8a1d8309362664883a66c28040d5f98555ddab2b6e3688b",
     "urls": [
-      "https://gitee.com/recur_799/metaclouds-topology-macos-releases/releases/download/v1.2.1/MetaClouds-1.2.1-macos-arm64-update.zip",
-      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.1/MetaClouds-1.2.1-macos-arm64-update.zip"
+      "https://gitee.com/recur_799/metaclouds-topology-macos-releases/releases/download/v1.2.2/MetaClouds-1.2.2-macos-arm64-update.zip",
+      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.2/MetaClouds-1.2.2-macos-arm64-update.zip"
     ],
     "platform": "macos",
     "architecture": "arm64",
@@ -90,5 +90,5 @@
       0
     ]
   },
-  "signature": "kB5wTOXuwL5hq2h1jIDSIGL4jZIIdGO9hJgRPyBueDJUzvAGNxQ+wldUcVH/hirXpHZaQgW31nGBLipXt2yCDg=="
+  "signature": "bfC/2HXhDdUKjuJNWSsDkKmV9yPbzmQvYlnqKcU2wGFgtFHjg0eP6a3jz0AXy2eLO5Z36Lb5rLDcp8dEG+d3CA=="
 }
