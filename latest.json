@@ -3,7 +3,7 @@
     "schema": 1,
     "product": "metaclouds-topology-exporter",
     "version": "1.2.3",
-    "notes": "1. 简化 VLAN 变更助手为新增VLAN和修改VLAN，合并接口搜索与 LLDP 选择，常驻展示两端当前 VLAN，支持批量增删及按实际差异回退。\n2. DHCP 下联从当前核心组逐层选择，自动补齐已确认路径，接口按核心纵向展示；支持明确跳过，第三方设备列出人工事项并允许生成已知本端命令。\n3. 网关 MAC 仅展示当前双核心 VLAN 接口已配置值；保留手填草稿，检查格式、已知冲突和两端一致性。\n4. 自动识别单核心集中式、双核心集中式及接入层分布式网关。集中式 DHCP 只由一台核心提供，不生成 failover；分布式生成控制器实施方案。\n5. DHCP 和 VLAN Word 增加封面、可更新三级目录、大纲、分节页码及正式排版，保留可编辑命令、回退和工程师填写区。\n6. Word 按相关设备嵌入 TXT 配置附件。优先原始运行配置；结构化记录提供可转换部分的 CLI 核对参考，另附完整采集记录。\n\nGitee 附件存储受限，本次 Mac ARM64 更新包通过 GitHub 下载。",
+    "notes": "1. 简化 VLAN 变更助手为新增VLAN和修改VLAN，合并接口搜索与 LLDP 选择，常驻展示两端当前 VLAN，支持批量增删及按实际差异回退。\n2. DHCP 下联从当前核心组逐层选择，自动补齐已确认路径，接口按核心纵向展示；支持明确跳过，第三方设备列出人工事项并允许生成已知本端命令。\n3. 网关 MAC 仅展示当前双核心 VLAN 接口已配置值；保留手填草稿，检查格式、已知冲突和两端一致性。\n4. 自动识别单核心集中式、双核心集中式及接入层分布式网关。集中式 DHCP 只由一台核心提供，不生成 failover；分布式生成控制器实施方案。\n5. DHCP 和 VLAN Word 增加封面、可更新三级目录、大纲、分节页码及正式排版，保留可编辑命令、回退和工程师填写区。\n6. Word 按相关设备嵌入 TXT 配置附件。优先原始运行配置；结构化记录提供可转换部分的 CLI 核对参考，另附完整采集记录。\n",
     "history": [
       {
         "version": "1.2.3",
@@ -232,5 +232,5 @@
       "程序文件/lld_export.py"
     ]
   },
-  "signature": "I4iAGQGSigLiHI1696ChXrV8i0HT8jA7kc3Ic1tS4igINtmuZXH37zj5bjOxBSP34wWs5x536XS87z14lINOBw=="
+  "signature": "hDKRTl+bynKoLXpoQ9S5NsNBRdKW6kxiLUCY5rdphuYza9R0TDw+1srUFscfaQzpML2N7IwQP4wSaGSZDzwvDw=="
 }
