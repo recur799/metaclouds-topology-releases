@@ -2,9 +2,14 @@
   "payload": {
     "schema": 2,
     "product": "metaclouds-topology-exporter",
-    "version": "1.2.4",
-    "notes": "1. 首页增加设备账号 CSV 导入，可创建独立项目；支持华为、华三、思科、锐捷的只读 SSH 采集、LLDP 拓扑和完整运行配置留存。\n2. 增加 Ping、路由跟踪、TCP 端口测试、主机检测和子网计算，结果支持复制和导出。\n3. 精简 DHCP 和 VLAN 助手、更多工具菜单及重复说明；修正 DHCP 服务归属判断，网关 MAC 按 VLAN 数字排序并保留输入草稿。\n4. 下联接口可直接切换核心和已选下游设备；搜索与切换区随页面正常滚动。历史、推断及第三方邻居不再直接禁用已知本端接口，真实路径歧义保留提示。\n5. Word 简化为变更概述、实施准备、执行步骤、验证与回退、配置存档；增加完整配置人工存档提示，仅将确认完整的原始配置作为 TXT 附件。\n",
+    "version": "1.2.5",
+    "notes": "1. 精简网络工具为平级标签、固定输入和单个结果滚动区，保留各工具输入与结果；移除设备详情的网络测试跳转和重复提示。\n2. 端口扫描增加 TCP、UDP、TCP＋UDP，支持常用、全部、自定义范围、筛选排序和分页，完整导出全部结果。UDP 无响应显示“开放或被过滤”。\n3. 子网计算增加起止 IP 反算覆盖网段与精确 CIDR、按主机数量计算掩码，保留 /31、/32。\n4. NAC 交换机支持单独更新此设备及上下游；仅 NAC 范围不要求控制器连接，混合范围支持部分成功，失败或不完整读取保留历史数据。\n5. 下联接口改为每页 12 项，翻页与切换核心保留勾选；已选接口及两端 VLAN 集中为一张表，共用一个 VLAN 查询框。\n6. 新增 VLAN 与 DHCP 命令按核心到下游排列，复制和 Word 顺序一致，回退按相反顺序。\n7. DHCP 实际查询兼容表格及键值输出、租期字段差异和未返回的数量；修正指纹确认后失败按钮状态，错误提示支持关闭。\n",
     "history": [
+      {
+        "version": "1.2.5",
+        "date": "2026-12-02",
+        "notes": "1. 精简网络工具为平级标签、固定输入和单个结果滚动区，保留各工具输入与结果；移除设备详情的网络测试跳转和重复提示。\n2. 端口扫描增加 TCP、UDP、TCP＋UDP，支持常用、全部、自定义范围、筛选排序和分页，完整导出全部结果。UDP 无响应显示“开放或被过滤”。\n3. 子网计算增加起止 IP 反算覆盖网段与精确 CIDR、按主机数量计算掩码，保留 /31、/32。\n4. NAC 交换机支持单独更新此设备及上下游；仅 NAC 范围不要求控制器连接，混合范围支持部分成功，失败或不完整读取保留历史数据。\n5. 下联接口改为每页 12 项，翻页与切换核心保留勾选；已选接口及两端 VLAN 集中为一张表，共用一个 VLAN 查询框。\n6. 新增 VLAN 与 DHCP 命令按核心到下游排列，复制和 Word 顺序一致，回退按相反顺序。\n7. DHCP 实际查询兼容表格及键值输出、租期字段差异和未返回的数量；修正指纹确认后失败按钮状态，错误提示支持关闭。"
+      },
       {
         "version": "1.2.4",
         "date": "2026-12-02",
@@ -91,11 +96,11 @@
         "version": "1.0.0"
       }
     ],
-    "size": 94955726,
-    "sha256": "74a3cc4c10d3888737a342afc94781010e655e399e70347b03ea35e3a2feded6",
+    "size": 94974305,
+    "sha256": "233291787ba94160c99191a83ddd90c573ea5c5caca02cdb62af1866bc1895bb",
     "urls": [
-      "https://gitee.com/recur_799/metaclouds-topology-macos-releases/releases/download/v1.2.4/MetaClouds-1.2.4-macos-arm64-update.zip",
-      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.4/MetaClouds-1.2.4-macos-arm64-update.zip"
+      "https://gitee.com/recur_799/metaclouds-topology-macos-releases/releases/download/v1.2.5/MetaClouds-1.2.5-macos-arm64-update.zip",
+      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.5/MetaClouds-1.2.5-macos-arm64-update.zip"
     ],
     "platform": "macos",
     "architecture": "arm64",
@@ -105,5 +110,5 @@
       0
     ]
   },
-  "signature": "pQCbmkZtkuTCQiBIZLrj7Ip5edudh5KZwg3bA81aaJix2PWS23W4VJgA2xBNMlXLesvSRbzCqyxnn1xM65izDw=="
+  "signature": "gBUUwN5zCu5i5MchV2GAislGnbrHwp3GxDWU+yT3BhJpivc+2skQCUXV3fdBFOYSyNCBNobyVgJ53ckRq2ytAQ=="
 }
