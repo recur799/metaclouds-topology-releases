@@ -2,9 +2,14 @@
   "payload": {
     "schema": 1,
     "product": "metaclouds-topology-exporter",
-    "version": "1.2.3",
-    "notes": "1. 简化 VLAN 变更助手为新增VLAN和修改VLAN，合并接口搜索与 LLDP 选择，常驻展示两端当前 VLAN，支持批量增删及按实际差异回退。\n2. DHCP 下联从当前核心组逐层选择，自动补齐已确认路径，接口按核心纵向展示；支持明确跳过，第三方设备列出人工事项并允许生成已知本端命令。\n3. 网关 MAC 仅展示当前双核心 VLAN 接口已配置值；保留手填草稿，检查格式、已知冲突和两端一致性。\n4. 自动识别单核心集中式、双核心集中式及接入层分布式网关。集中式 DHCP 只由一台核心提供，不生成 failover；分布式生成控制器实施方案。\n5. DHCP 和 VLAN Word 增加封面、可更新三级目录、大纲、分节页码及正式排版，保留可编辑命令、回退和工程师填写区。\n6. Word 按相关设备嵌入 TXT 配置附件。优先原始运行配置；结构化记录提供可转换部分的 CLI 核对参考，另附完整采集记录。\n",
+    "version": "1.2.4",
+    "notes": "1. 首页增加设备账号 CSV 导入，可创建独立项目；支持华为、华三、思科、锐捷的只读 SSH 采集、LLDP 拓扑和完整运行配置留存。\n2. 增加 Ping、路由跟踪、TCP 端口测试、主机检测和子网计算，结果支持复制和导出。\n3. 精简 DHCP 和 VLAN 助手、更多工具菜单及重复说明；修正 DHCP 服务归属判断，网关 MAC 按 VLAN 数字排序并保留输入草稿。\n4. 下联接口可直接切换核心和已选下游设备；搜索与切换区随页面正常滚动。历史、推断及第三方邻居不再直接禁用已知本端接口，真实路径歧义保留提示。\n5. Word 简化为变更概述、实施准备、执行步骤、验证与回退、配置存档；增加完整配置人工存档提示，仅将确认完整的原始配置作为 TXT 附件。\n",
     "history": [
+      {
+        "version": "1.2.4",
+        "date": "2026-12-02",
+        "notes": "1. 首页增加设备账号 CSV 导入，可创建独立项目；支持华为、华三、思科、锐捷的只读 SSH 采集、LLDP 拓扑和完整运行配置留存。\n2. 增加 Ping、路由跟踪、TCP 端口测试、主机检测和子网计算，结果支持复制和导出。\n3. 精简 DHCP 和 VLAN 助手、更多工具菜单及重复说明；修正 DHCP 服务归属判断，网关 MAC 按 VLAN 数字排序并保留输入草稿。\n4. 下联接口可直接切换核心和已选下游设备；搜索与切换区随页面正常滚动。历史、推断及第三方邻居不再直接禁用已知本端接口，真实路径歧义保留提示。\n5. Word 简化为变更概述、实施准备、执行步骤、验证与回退、配置存档；增加完整配置人工存档提示，仅将确认完整的原始配置作为 TXT 附件。"
+      },
       {
         "version": "1.2.3",
         "date": "2026-11-30",
@@ -86,11 +91,11 @@
         "version": "1.0.0"
       }
     ],
-    "size": 44610799,
-    "sha256": "934129d73d1ca2c5eb5cce779c6875f11c7dc394c3be9873c0b94382d8ac245d",
+    "size": 44637066,
+    "sha256": "8b160e74487daeb3fcac623de59730aea8123e9aee0f649de51fed3345271775",
     "urls": [
-      "https://gitee.com/recur_799/metaclouds-topology-releases/releases/download/v1.2.3/topology-exporter-1.2.3.zip",
-      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.3/topology-exporter-1.2.3.zip"
+      "https://gitee.com/recur_799/metaclouds-topology-releases/releases/download/v1.2.4/topology-exporter-1.2.4.zip",
+      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.4/topology-exporter-1.2.4.zip"
     ],
     "minimum_python": [
       3,
@@ -128,6 +133,11 @@
       "程序文件/windows-launcher.json",
       "程序文件/platform_runtime.py",
       "程序文件/config_attachments.py",
+      "程序文件/standalone_collect.py",
+      "程序文件/standalone_bridge.py",
+      "程序文件/network_tools.py",
+      "程序文件/workbench/local-tools.js",
+      "程序文件/workbench/local-tools.css",
       "程序文件/companion_terminal.py",
       "程序文件/assets/configuration-guide.pdf.txt",
       "程序文件/assets/configuration-guide-index.json",
@@ -232,5 +242,5 @@
       "程序文件/lld_export.py"
     ]
   },
-  "signature": "hDKRTl+bynKoLXpoQ9S5NsNBRdKW6kxiLUCY5rdphuYza9R0TDw+1srUFscfaQzpML2N7IwQP4wSaGSZDzwvDw=="
+  "signature": "boLpgWUbuAfYpPzQM/kr20AiyFQsjcua5GCXoZ3hFOMp4alfhTjRR5s5axVi4j5MMrTuYH7w9D57DzQ5f1N+CA=="
 }
