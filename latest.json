@@ -2,9 +2,14 @@
   "payload": {
     "schema": 1,
     "product": "metaclouds-topology-exporter",
-    "version": "1.2.5",
-    "notes": "1. 精简网络工具为平级标签、固定输入和单个结果滚动区，保留各工具输入与结果；移除设备详情的网络测试跳转和重复提示。\n2. 端口扫描增加 TCP、UDP、TCP＋UDP，支持常用、全部、自定义范围、筛选排序和分页，完整导出全部结果。UDP 无响应显示“开放或被过滤”。\n3. 子网计算增加起止 IP 反算覆盖网段与精确 CIDR、按主机数量计算掩码，保留 /31、/32。\n4. NAC 交换机支持单独更新此设备及上下游；仅 NAC 范围不要求控制器连接，混合范围支持部分成功，失败或不完整读取保留历史数据。\n5. 下联接口改为每页 12 项，翻页与切换核心保留勾选；已选接口及两端 VLAN 集中为一张表，共用一个 VLAN 查询框。\n6. 新增 VLAN 与 DHCP 命令按核心到下游排列，复制和 Word 顺序一致，回退按相反顺序。\n7. DHCP 实际查询兼容表格及键值输出、租期字段差异和未返回的数量；修正指纹确认后失败按钮状态，错误提示支持关闭。\n",
+    "version": "1.2.6",
+    "notes": "元创云端运维巡检工具 1.2.6\n\n1. VLAN 变更助手合并新增与修改。可按交换机多选接口、分批指定 VLAN，并按已确认路径生成变更和回退命令。\n2. DHCP 按实际地址池绑定确认服务核心。DNS 支持选填，IP/MAC 绑定可生成解除和回退命令。\n3. 支持手动录制设备 SSH 会话，生成的方案自动存入运维历史。\n4. 整理更多工具，恢复导出离线采集包，VLAN 标注可搜索。修复静态绑定手册定位及右侧栏展开时的主题菜单。\n\nWindows 提供 x64 和 ARM64 安装支持。macOS 提供 Apple Silicon 和 Intel 版本，支持 macOS 15 及以上。\n\nGitee 附件大小限制。Intel Mac 的 DMG 安装包从 GitHub 下载。\n\nGitee 附件存储受限，本次 Mac ARM64 更新包通过 GitHub 下载。",
     "history": [
+      {
+        "version": "1.2.6",
+        "date": "2026-12-08",
+        "notes": "1. VLAN 变更助手合并新增与修改。可按交换机多选接口、分批指定 VLAN，并按已确认路径生成变更和回退命令。\n2. DHCP 按实际地址池绑定确认服务核心。DNS 支持选填，IP/MAC 绑定可生成解除和回退命令。\n3. 支持手动录制设备 SSH 会话，生成的方案自动存入运维历史。\n4. 整理更多工具，恢复导出离线采集包，VLAN 标注可搜索。修复静态绑定手册定位及右侧栏展开时的主题菜单。"
+      },
       {
         "version": "1.2.5",
         "date": "2026-12-02",
@@ -96,11 +101,11 @@
         "version": "1.0.0"
       }
     ],
-    "size": 44645064,
-    "sha256": "d846288e8de60405260f9d8824e13d4cf917c6c801ee98cf04ccc524025fe99b",
+    "size": 44653018,
+    "sha256": "b9feaa5941dbc916e14d524c93c48b0a8cf93ec06b8194beb5f0732fb229f370",
     "urls": [
-      "https://gitee.com/recur_799/metaclouds-topology-releases/releases/download/v1.2.5/topology-exporter-1.2.5.zip",
-      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.5/topology-exporter-1.2.5.zip"
+      "https://gitee.com/recur_799/metaclouds-topology-releases/releases/download/v1.2.6/topology-exporter-1.2.6.zip",
+      "https://github.com/recur799/metaclouds-topology-releases/releases/download/v1.2.6/topology-exporter-1.2.6.zip"
     ],
     "minimum_python": [
       3,
@@ -117,6 +122,9 @@
       "程序文件/nac_browser_compat.py",
       "程序文件/switch_identity.py",
       "程序文件/workbench/device-tools.js",
+      "程序文件/operation_history.py",
+      "程序文件/terminal_archive.py",
+      "程序文件/workbench/operation-history.js",
       "程序文件/device_access.py",
       "程序文件/device_ssh.py",
       "程序文件/dhcp_services.py",
@@ -247,5 +255,5 @@
       "程序文件/lld_export.py"
     ]
   },
-  "signature": "Io4+tabJZnhptLyDFgnGCuceZZcSNZzMB80ZwuMBMcDAzG2CZS+FDSH+ZvTm6/vQ2N6Ao7hIEVxUl4lDZlepAw=="
+  "signature": "/AFI0UA7cKdKomrXz96tM/CttWJXKUlZA8gtCX4cH0UXf6dREum6WlG/lsjEFkbYB0Fu+FX4kSgbDnDMto8pCw=="
 }
